@@ -1,8 +1,8 @@
 import java.util.Random;
 
 public class Lesson_Hw_4_game {
-    public static int bossHealth = 700;
-    public static int bossDamage = 50;
+    public static int bossHealth = 1200;
+    public static int bossDamage = 100;
     public static String bossDefence;
     public static int[] heroesHealth = {280, 270, 250, 280, 500, 250, 220, 280};
     public static int[] heroesDamage = {20, 15, 10, 0, 5, 15, 0, 25};
@@ -128,7 +128,7 @@ public class Lesson_Hw_4_game {
                 }
             }
         }
-        
+
         if (heroesHealth[golemIndex] > 0) {
             heroesHealth[golemIndex] -= totalAbsorbed;
             if (heroesHealth[golemIndex] < 0) heroesHealth[golemIndex] = 0;
